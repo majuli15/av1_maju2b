@@ -1,7 +1,7 @@
-.card{
-  transition: 0.3s;
+body {
+  background-color: #f8f9fa;
 }
 
-.card:hover{
-  transform: scale(1.03);
-}
+.card {
+  border-radius: 10px;
+}      
