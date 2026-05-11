@@ -1,4 +1,4 @@
-alert("funcionando");
+
 const container = document.querySelector("#paises");
 const loading = document.querySelector("#loading");
 const erro = document.querySelector("#erro");
