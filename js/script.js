@@ -8,7 +8,7 @@ async function carregarPaises() {
     loading.textContent = "Carregando...";
     erro.textContent = "";
 
-    const resposta = await fetch("https://restcountries.com/v3.1/all");
+    const resposta = await fetch("https://restcountries.com/v3.1/all?fields=name,capital,currencies,population,flags");
 
     if (!resposta.ok) {
       throw new Error("Erro na API");
